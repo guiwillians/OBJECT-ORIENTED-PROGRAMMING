@@ -6,7 +6,26 @@ import br.com.fiapride.model.Mouse;
 
 public class SistemaPrincipal {
     public static void main(String[] args) {
-        Mouse meuMouse = new Mouse();
+        Passageiro passageiro1 = new Passageiro("Ana Silva", "222");
+        System.out.println("Recarga passageiro 1");
+        passageiro1.adicionarSaldo(50.0);
+
+        Passageiro passageiro2 = new Passageiro("Carlos Souza", "333");
+        System.out.println("Recarga passageiro 2");
+        passageiro2.adicionarSaldo(12.50);
+
+        System.out.println("--- Sistema FiapRide ---");
+        System.out.println("Passageiro: " + passageiro1.nome + " | Saldo: R$ " + passageiro1.saldo + " | CPF: " + passageiro1.cpf);
+        System.out.println("Passageiro: " + passageiro2.nome + " | Saldo: R$ " + passageiro2.saldo + " | CPF: " + passageiro2.cpf);
+
+        System.out.println("Pagando viagem do passageiro 1");
+        passageiro1.pagarViagem(20);
+
+        System.out.println("Pagando viagem do passageiro 2");
+        passageiro2.pagarViagem(20);
+        }
+    }
+        /*Mouse meuMouse = new Mouse();
         meuMouse.cor = "Preto";
         meuMouse.marca = "Microsoft";
         meuMouse.dpi = 800;
@@ -21,7 +40,7 @@ public class SistemaPrincipal {
         System.out.println("Meu mouse é: " + meuMouse.cor);
         System.out.println("Mouse da Fiap é: " + mousedafiap.cor);
     }
-}
+}*/
 
        /* // INSTANCIAÇÃO
         // O comando 'new' aloca memória para um novo objeto.
